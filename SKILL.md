@@ -1,6 +1,6 @@
 ---
 name: decision-clicker
-description: Operate, integrate, and verify Decision Clicker (ellmos-ai/decision-clicker) for local-first file-based decision chains (`TO-DECIDE-USER.txt`), proposal submission (`ProposalSubmitter` / `/api/new` / `decision-clicker add`), chain health checks, and human-in-the-loop governance boundaries.
+description: Operate, integrate, and verify Decision Clicker (open201miles/decision-clicker) for local-first file-based decision chains (`TO-DECIDE-USER.txt`), proposal submission (`ProposalSubmitter` / `/api/new` / `decision-clicker add`), chain health checks, and human-in-the-loop governance boundaries.
 ---
 
 # Decision Clicker — Product & Integration Skill

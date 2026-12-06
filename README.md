@@ -212,7 +212,7 @@ Decision Clicker is specifically built for sensitive personal and organizational
 ### Development Installation (with test suite & linter)
 
 ```bash
-git clone https://github.com/ellmos-ai/decision-clicker.git
+git clone https://github.com/open201miles/decision-clicker.git
 cd decision-clicker
 python -m venv .venv
 
@@ -235,7 +235,7 @@ python -m pip install .
 Copy the prompt below into Claude Code, Codex, Gemini, or your preferred coding agent:
 
 ```text
-Inspect https://github.com/ellmos-ai/decision-clicker/blob/master/llms.txt and SKILL.md, clone the repository locally, install `decision-clicker` in a virtual environment (`python -m pip install .`), verify with `decision-clicker --help` and `decision-clicker --check --chain tests/data/chain`, and report the available CLI/proposal seams without modifying any live decision chain.
+Inspect https://github.com/open201miles/decision-clicker/blob/master/llms.txt and SKILL.md, clone the repository locally, install `decision-clicker` in a virtual environment (`python -m pip install .`), verify with `decision-clicker --help` and `decision-clicker --check --chain tests/data/chain`, and report the available CLI/proposal seams without modifying any live decision chain.
 ```
 
 ---
@@ -412,13 +412,13 @@ Decision Clicker operates within the open-bricks and ellmos-ai ecosystems, coord
 
 | Repository | Organization | Category | Integration Role with Decision Clicker |
 |---|---|---|---|
-| [`policy-registry`](https://github.com/ellmos-ai/policy-registry) | `ellmos-ai` | Governance | **Parent Bundle Seam:** Requires `decision.clicker` capability as its human writer/UI component. |
-| [`system-auditor`](https://github.com/ellmos-ai/system-auditor) | `ellmos-ai` | Infrastructure | Audits multi-host runtime states and flags pending decisions. |
+| [`policy-registry`](https://github.com/open201miles/policy-registry) | `ellmos-ai` | Governance | **Parent Bundle Seam:** Requires `decision.clicker` capability as its human writer/UI component. |
+| [`system-auditor`](https://github.com/open201miles/system-auditor) | `ellmos-ai` | Infrastructure | Audits multi-host runtime states and flags pending decisions. |
 | [`assistant-core`](https://github.com/ellmos-ai/assistant-core) | `ellmos-ai` | AI Infrastructure | Async agent fleet core engine producing governance requests. |
 | [`store-packager`](https://github.com/ellmos-ai/store-packager) | `ellmos-ai` | Packaging | Packages decision-chain modules into distributable artifacts. |
-| [`clip-storyboard-director`](https://github.com/ellmos-ai/clip-storyboard-director) | `ellmos-ai` | Media Automation | Utilizes human decisions for storyboard cut approval. |
-| [`sqlite-transit-sync`](https://github.com/ellmos-ai/sqlite-transit-sync) | `ellmos-ai` | Data Sync | Syncs structured governance mirrors across local machines. |
-| [`clutch`](https://github.com/ellmos-ai/clutch) | `ellmos-ai` | Supervisor | Manages background decision-server processes. |
+| [`clip-storyboard-director`](https://github.com/open201miles/clip-storyboard-director) | `ellmos-ai` | Media Automation | Utilizes human decisions for storyboard cut approval. |
+| [`sqlite-transit-sync`](https://github.com/open201miles/sqlite-transit-sync) | `ellmos-ai` | Data Sync | Syncs structured governance mirrors across local machines. |
+| [`clutch`](https://github.com/open201miles/clutch) | `ellmos-ai` | Supervisor | Manages background decision-server processes. |
 | [`ellmos-installer`](https://github.com/ellmos-ai/ellmos-installer) | `ellmos-ai` | Deployment | Automated local installation for decision services. |
 | [`app-rotator`](https://github.com/dev-bricks/app-rotator) | `dev-bricks` | Orchestration | Gracefully restarts local server instances on port changes. |
 | [`workflowhooker`](https://github.com/dev-bricks/workflowhooker) | `dev-bricks` | Automation | Triggers Git and webhook hooks upon decision finalization. |
