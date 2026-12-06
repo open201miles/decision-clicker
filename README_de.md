@@ -212,7 +212,7 @@ Decision Clicker wurde speziell für vertrauliche persönliche und unternehmeris
 ### Entwicklungsumgebung (mit Tests & Linter)
 
 ```bash
-git clone https://github.com/ellmos-ai/decision-clicker.git
+git clone https://github.com/open201miles/decision-clicker.git
 cd decision-clicker
 python -m venv .venv
 
@@ -235,7 +235,7 @@ python -m pip install .
 Kopiere den folgenden Prompt in Claude Code, Codex, Gemini oder deinen bevorzugten KI-Agenten:
 
 ```text
-Lies https://github.com/ellmos-ai/decision-clicker/blob/master/llms.txt und SKILL.md, klone das Repository lokal, installiere `decision-clicker` in einer virtuellen Umgebung (`python -m pip install .`), verifiziere mit `decision-clicker --help` sowie `decision-clicker --check --chain tests/data/chain` und berichte die verfügbaren CLI- und Vorschlags-Schnittstellen, ohne eine produktive Entscheidungskette zu verändern.
+Lies https://github.com/open201miles/decision-clicker/blob/master/llms.txt und SKILL.md, klone das Repository lokal, installiere `decision-clicker` in einer virtuellen Umgebung (`python -m pip install .`), verifiziere mit `decision-clicker --help` sowie `decision-clicker --check --chain tests/data/chain` und berichte die verfügbaren CLI- und Vorschlags-Schnittstellen, ohne eine produktive Entscheidungskette zu verändern.
 ```
 
 ---
@@ -412,13 +412,13 @@ Decision Clicker ist in das Open-Bricks- und Ellmos-AI-Ökosystem eingebettet un
 
 | Repository | Organisation | Bereich | Rolle im Zusammenspiel |
 |---|---|---|---|
-| [`policy-registry`](https://github.com/ellmos-ai/policy-registry) | `ellmos-ai` | Governance | **Übergeordnetes Bundle:** Benötigt `decision.clicker` als Schreib-/UI-Komponente. |
-| [`system-auditor`](https://github.com/ellmos-ai/system-auditor) | `ellmos-ai` | Infrastruktur | Prüft Systemzustände und meldet ausstehende Entscheidungen. |
+| [`policy-registry`](https://github.com/open201miles/policy-registry) | `ellmos-ai` | Governance | **Übergeordnetes Bundle:** Benötigt `decision.clicker` als Schreib-/UI-Komponente. |
+| [`system-auditor`](https://github.com/open201miles/system-auditor) | `ellmos-ai` | Infrastruktur | Prüft Systemzustände und meldet ausstehende Entscheidungen. |
 | [`assistant-core`](https://github.com/ellmos-ai/assistant-core) | `ellmos-ai` | KI-Infrastruktur | Asynchrone Agenten-Engine, die Entscheidungsanfragen erzeugt. |
 | [`store-packager`](https://github.com/ellmos-ai/store-packager) | `ellmos-ai` | Paketierung | Bündelt Module und Konfigurationen in Auslieferungspakete. |
-| [`clip-storyboard-director`](https://github.com/ellmos-ai/clip-storyboard-director) | `ellmos-ai` | Medienautomation | Nutzt Entscheidungen zur manuellen Freigabe von Schnittfolgen. |
-| [`sqlite-transit-sync`](https://github.com/ellmos-ai/sqlite-transit-sync) | `ellmos-ai` | Datensynchronisation | Gleicht Revisionsstände zwischen lokalen Arbeitsstationen ab. |
-| [`clutch`](https://github.com/ellmos-ai/clutch) | `ellmos-ai` | Prozessverwaltung | Verwaltet und überwacht Server-Hintergrundprozesse. |
+| [`clip-storyboard-director`](https://github.com/open201miles/clip-storyboard-director) | `ellmos-ai` | Medienautomation | Nutzt Entscheidungen zur manuellen Freigabe von Schnittfolgen. |
+| [`sqlite-transit-sync`](https://github.com/open201miles/sqlite-transit-sync) | `ellmos-ai` | Datensynchronisation | Gleicht Revisionsstände zwischen lokalen Arbeitsstationen ab. |
+| [`clutch`](https://github.com/open201miles/clutch) | `ellmos-ai` | Prozessverwaltung | Verwaltet und überwacht Server-Hintergrundprozesse. |
 | [`ellmos-installer`](https://github.com/ellmos-ai/ellmos-installer) | `ellmos-ai` | Bereitstellung | Automatisierte Installation lokaler Steuerungsdienste. |
 | [`app-rotator`](https://github.com/dev-bricks/app-rotator) | `dev-bricks` | Orchestrierung | Ermöglicht unterbrechungsfreie Serverstarts bei Portwechseln. |
 | [`workflowhooker`](https://github.com/dev-bricks/workflowhooker) | `dev-bricks` | Automation | Löst Webhooks und Git-Aktionen nach getroffener Entscheidung aus. |

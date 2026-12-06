@@ -6,7 +6,7 @@
 
 Quick install & verify:
 ```bash
-git clone https://github.com/ellmos-ai/decision-clicker.git && cd decision-clicker
+git clone https://github.com/open201miles/decision-clicker.git && cd decision-clicker
 python -m pip install .
 decision-clicker --help
 ```

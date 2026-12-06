@@ -30,7 +30,7 @@ Examples of unacceptable behavior include:
 
 ### Enforcement
 
-To report abusive, harassing, or otherwise unacceptable behavior, [request a private channel from the community leaders](https://github.com/ellmos-ai/decision-clicker/issues/new?template=private_contact.md). Keep incident details and personal information out of the public request. The community leaders will review complaints promptly and fairly once received privately.
+To report abusive, harassing, or otherwise unacceptable behavior, [request a private channel from the community leaders](https://github.com/open201miles/decision-clicker/issues/new?template=private_contact.md). Keep incident details and personal information out of the public request. The community leaders will review complaints promptly and fairly once received privately.
 
 ### Attribution
 
@@ -63,4 +63,4 @@ Beispiele für inakzeptables Verhalten:
 
 ### Durchsetzung
 
-Wenn Sie einen Vorfall melden möchten, [fragen Sie bei der Projektleitung einen vertraulichen Meldeweg an](https://github.com/ellmos-ai/decision-clicker/issues/new?template=private_contact.md). Lassen Sie Angaben zum Vorfall und personenbezogene Daten in der öffentlichen Anfrage weg. Die Projektleitung prüft vertraulich eingegangene Meldungen zeitnah und fair.
+Wenn Sie einen Vorfall melden möchten, [fragen Sie bei der Projektleitung einen vertraulichen Meldeweg an](https://github.com/open201miles/decision-clicker/issues/new?template=private_contact.md). Lassen Sie Angaben zum Vorfall und personenbezogene Daten in der öffentlichen Anfrage weg. Die Projektleitung prüft vertraulich eingegangene Meldungen zeitnah und fair.

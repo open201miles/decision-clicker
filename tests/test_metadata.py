@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Automated metadata contract tests for ellmos-ai/decision-clicker.
+"""Automated metadata contract tests for open201miles/decision-clicker.
 
 Validates PEP 621 compliance, OS classifiers, pytest configuration,
 .gitignore hardening, CI workflow security, bilingual documentation parity,

@@ -18,7 +18,7 @@
 
 ### 2. Installation Command
 ```bash
-git clone https://github.com/ellmos-ai/decision-clicker.git
+git clone https://github.com/open201miles/decision-clicker.git
 cd decision-clicker
 python -m pip install -e ".[dev]"   # or `python -m pip install .` for runtime only
 ```
