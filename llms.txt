@@ -34,8 +34,13 @@ python -m pytest -ra -v
 from pathlib import Path
 from decision_clicker.api import ProposalSubmitter
 
-submitter = ProposalSubmitter(Path("tests/data/chain"))
-entries = submitter  # Agents propose open items; human operator decides via HTML UI or DecisionClicker
+submitter = ProposalSubmitter(Path("path/to/_DECISIONS"))  # your own chain directory
+result = submitter.submit(
+    "Pick a storage backend",
+    frage="Which backend should the export use?",
+    optionen=["SQLite", "JSON files"],
+    empfehlung="SQLite",
+)  # adds one open proposal; a human decides via the HTML UI or DecisionClicker
 ```
 Or inspect a chain read-only via CLI:
 ```bash

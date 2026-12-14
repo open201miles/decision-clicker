@@ -345,6 +345,7 @@ def test_policy_p022_agentic_readiness():
     assert "ProposalSubmitter" in skill_text
 
     llms_text = llms_path.read_text(encoding="utf-8")
+    assert "submitter.submit(" in llms_text and "entries = submitter " not in llms_text
     for marker in ("Requirements", "Installation Command", "Verification Command", "Minimal Usage Example"):
         assert marker in llms_text
 
