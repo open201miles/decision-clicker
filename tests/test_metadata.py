@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Automated metadata contract tests for ellmos-ai/decision-clicker.
+"""Automated metadata contract tests for open201miles/decision-clicker.
 
 Validates PEP 621 compliance, OS classifiers, pytest configuration,
 .gitignore hardening, CI workflow security, bilingual documentation parity,
@@ -117,8 +117,13 @@ def test_security_policy_slas_and_contacts():
 
     assert "48h" in sec_text, "SECURITY.md must specify 48h acknowledgment SLA"
     assert "5" in sec_text and ("Triage" in sec_text or "triage" in sec_text)
-    assert "security@open-bricks.org" in sec_text
-    assert "security@ellmos.ai" in sec_text
+    template = ROOT / ".github/ISSUE_TEMPLATE/private_contact.md"
+    assert f"issues/new?template={template.name}" in sec_text
+    assert "The request is public." in sec_text
+    assert "Die Anfrage ist öffentlich." in sec_text
+    template_text = template.read_text(encoding="utf-8")
+    assert "This issue is public." in template_text
+    assert "Dieses Issue ist öffentlich." in template_text
     assert "1.1.x" in sec_text, "Supported versions table must include 1.1.x"
 
 
