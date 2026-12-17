@@ -4,8 +4,8 @@
 
 - **Version:** 1.1.2
 - **Status:** Active (Pfad B Discoverability, Policy P-022 Agentic Readiness & Visual UI Gallery)
-- **Last-Checked:** 2026-11-15
-- **Verified Tests:** 405 passed | 100% green
+- **Last-Checked:** 2026-11-24
+- **Verified Tests:** 409 passed | 100% green
 - **License:** MIT (SPDX-License-Identifier: MIT)
 - **Ecosystem:** [ellmos-ai](https://github.com/ellmos-ai) · [open-bricks Umbrella](https://github.com/open-bricks)
 
@@ -34,8 +34,13 @@ python -m pytest -ra -v
 from pathlib import Path
 from decision_clicker.api import ProposalSubmitter
 
-submitter = ProposalSubmitter(Path("tests/data/chain"))
-entries = submitter  # Agents propose open items; human operator decides via HTML UI or DecisionClicker
+submitter = ProposalSubmitter(Path("path/to/_DECISIONS"))  # your own chain directory
+result = submitter.submit(
+    "Pick a storage backend",
+    frage="Which backend should the export use?",
+    optionen=["SQLite", "JSON files"],
+    empfehlung="SQLite",
+)  # adds one open proposal; a human decides via the HTML UI or DecisionClicker
 ```
 Or inspect a chain read-only via CLI:
 ```bash
