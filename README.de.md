@@ -5,14 +5,9 @@
 [English](README.md) · [Deutsch](README_de.md)
 
 [![Version](https://img.shields.io/badge/version-1.1.2-blue.svg)](pyproject.toml)
-[![CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](.github/workflows/ci.yml)
-[![Tests](https://img.shields.io/badge/tests-409%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](pyproject.toml)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](pyproject.toml)
-[![Privacy](https://img.shields.io/badge/privacy-100%25%20Local--First%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/security-RunAsInvoker%20%7C%20Non--Elevation-blue.svg)](SECURITY.md)
-[![Security SLA](https://img.shields.io/badge/security--SLA-48h%20Response%20%7C%205d%20Triage%20%7C%2030d%20Fix-informational.svg)](SECURITY.md)
-[![Third-Party](https://img.shields.io/badge/third--party-audited%20%7C%20zero%20dependencies-green.svg)](THIRD_PARTY_LICENSES.md)
 [![Agent Skill](https://img.shields.io/badge/skill-SKILL.md-teal.svg)](SKILL.md)
 [![Code Style](https://img.shields.io/badge/code%20style-Ruff-black.svg)](pyproject.toml)
 [![Ecosystem](https://img.shields.io/badge/ecosystem-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
@@ -123,7 +118,7 @@ Die Integrität von Decision Clicker wird durch 10 verbindliche Invarianten gesi
 | **INV-UNDO-07** | **Reversibles Undo mit Nachweis** | Nur Entscheidungen mit nachweislicher Decision-Clicker-Herkunft können zurückgesetzt werden; Protokoll ist append-only. | Herkunftsmarkierungsprüfung; Rücksetzungs-Eintrag im Verlauf. |
 | **INV-LOCK-08** | **Resilienz bei Fremdsperren** | Stoppt sofort bei fremden Sperren (`LOCK*.txt`, `LOCK.user.*`), einschließlich einer nicht selbst besessenen gleichnamigen Clicker-Sperre. | Fail-Closed Prüfung vor dem Öffnen von Schreib-Handles. |
 | **INV-CROSS-09** | **Plattformparität** | Vollständig deterministisches Verhalten unter Windows, Linux und macOS mit zeilenumbruchstolerantem Parsing. | Universelle Normalisierung von CRLF/LF (`\r\n` / `\n`) in Tests und I/O. |
-| **INV-SLA-10** | **Sicherheits-Reaktions-SLA** | 48 Stunden Eingangsbestätigung und 5 Werktage verbindliche Triage-Zusage. | Dokumentiert in `SECURITY.md` mit Multi-Kanal-Eskalation. |
+| **INV-SLA-10** | **Sicherheits-Reaktions-SLA** | 48 Stunden Eingangsbestätigung und 5 Werktage Triage-Zielfrist. | Dokumentiert in `SECURITY.md` mit Multi-Kanal-Eskalation. |
 
 ---
 
