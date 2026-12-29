@@ -154,12 +154,7 @@ def test_readme_badges_suite():
     text_en = (ROOT / "README.md").read_text(encoding="utf-8")
     expected_badges = [
         "version-1.1.2-blue.svg",
-        "CI-passing-brightgreen.svg",
-        "tests-409%20passed%20%7C%20100%25-brightgreen.svg",
-        "privacy-100%25%20Local--First%20%7C%20Zero--Egress-success.svg",
         "security-RunAsInvoker%20%7C%20Non--Elevation-blue.svg",
-        "security--SLA-48h%20Response%20%7C%205d%20Triage%20%7C%2030d%20Fix-informational.svg",
-        "third--party-audited%20%7C%20zero%20dependencies-green.svg",
         "skill-SKILL.md-teal.svg",
         "code%20style-Ruff-black.svg",
         "ecosystem-ellmos--ai-purple.svg",
@@ -483,7 +478,6 @@ def test_security_policy_remediation_sla():
     assert "30 calendar days" in content
     assert "30 Tage Fix-Plan" in content or "30 Tage Behebung" in content
     assert "30 Kalendertagen" in content
-
 
 
 def test_ci_timeout_minutes_guardrails():

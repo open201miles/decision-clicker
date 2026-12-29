@@ -1,5 +1,9 @@
 # Security Policy / Sicherheitsrichtlinie
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 [English](#english) · [Deutsch](#deutsch)
 
 ---
@@ -20,7 +24,7 @@ Security fixes are prioritized for the latest minor release line on the default 
 
 Keep vulnerability details private. If GitHub shows a **Report a vulnerability** button on the repository’s Security page, use that private form. Otherwise, [request a private reporting channel](https://github.com/open201miles/decision-clicker/issues/new?template=private_contact.md). The request is public. Leave out vulnerability details, evidence, credentials, personal information, and contact details. Wait for a maintainer to identify a private channel before sharing the report.
 
-For reports received through a private channel, we commit to an initial response acknowledging receipt within **48 hours**, a formal triage assessment within **5 business days**, and a targeted remediation plan or patch release within **30 calendar days**.
+For reports received through a private channel, we aim for an initial response acknowledging receipt within **48 hours**, a formal triage assessment within **5 business days**, and a targeted remediation plan or patch release within **30 calendar days**.
 
 ### Deployment Boundary & Threat Model
 
@@ -57,7 +61,7 @@ Sicherheitskorrekturen werden für die neueste Version auf dem Standard-Branch `
 
 Halten Sie Einzelheiten zu Sicherheitslücken vertraulich. Wenn GitHub auf der Sicherheitsseite des Repositorys eine Schaltfläche für private Meldungen anzeigt, verwenden Sie dieses Formular. Andernfalls können Sie [einen vertraulichen Meldeweg anfragen](https://github.com/open201miles/decision-clicker/issues/new?template=private_contact.md). Die Anfrage ist öffentlich. Lassen Sie Angaben zur Sicherheitslücke, Belege, Zugangsdaten, personenbezogene Daten und Kontaktdaten weg. Warten Sie, bis die Projektleitung einen vertraulichen Meldeweg nennt.
 
-Für vertraulich eingegangene Meldungen garantieren wir eine Eingangsbestätigung innerhalb von **48 Stunden**, eine fundierte Triage-Rückmeldung innerhalb von **5 Werktagen** sowie einen verbindlichen Behebungsplan bzw. Patch-Release innerhalb von **30 Kalendertagen**.
+Für vertraulich eingegangene Meldungen streben wir eine Eingangsbestätigung innerhalb von **48 Stunden**, eine fundierte Triage-Rückmeldung innerhalb von **5 Werktagen** sowie einen Behebungsplan bzw. Patch-Release innerhalb von **30 Kalendertagen** an.
 
 ### Schutzgrenzen & Sicherheitsmodell
 

@@ -5,14 +5,9 @@
 [English](README.md) · [Deutsch](README_de.md)
 
 [![Version](https://img.shields.io/badge/version-1.1.2-blue.svg)](pyproject.toml)
-[![CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](.github/workflows/ci.yml)
-[![Tests](https://img.shields.io/badge/tests-409%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](pyproject.toml)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](pyproject.toml)
-[![Privacy](https://img.shields.io/badge/privacy-100%25%20Local--First%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/security-RunAsInvoker%20%7C%20Non--Elevation-blue.svg)](SECURITY.md)
-[![Security SLA](https://img.shields.io/badge/security--SLA-48h%20Response%20%7C%205d%20Triage%20%7C%2030d%20Fix-informational.svg)](SECURITY.md)
-[![Third-Party](https://img.shields.io/badge/third--party-audited%20%7C%20zero%20dependencies-green.svg)](THIRD_PARTY_LICENSES.md)
 [![Agent Skill](https://img.shields.io/badge/skill-SKILL.md-teal.svg)](SKILL.md)
 [![Code Style](https://img.shields.io/badge/code%20style-Ruff-black.svg)](pyproject.toml)
 [![Ecosystem](https://img.shields.io/badge/ecosystem-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
@@ -123,7 +118,7 @@ The runtime integrity of Decision Clicker is governed by 10 non-negotiable invar
 | **INV-UNDO-07** | **Reversible Undo with Provenance** | Only decisions provably authored by Decision Clicker can be undone; resets are append-only. | Provenance marker verification; reset entries appended to audit log. |
 | **INV-LOCK-08** | **Foreign Lock & Multi-Agent Resilience** | Halts immediately upon encountering foreign locks (`LOCK*.txt`, `LOCK.user.*`), including an unowned same-named Clicker lock. | Fail-closed lock inspection before acquiring write handles. |
 | **INV-CROSS-09** | **Cross-Platform Parity** | 100% deterministic operation across Windows, Linux, and macOS with newline-agnostic parsing. | Universal newline normalization (`\r\n` / `\n`) across tests and I/O. |
-| **INV-SLA-10** | **Security Response SLA** | 48-hour response acknowledgment and 5-business-day triage commitment. | Documented security policy in `SECURITY.md` and multi-contact escalation. |
+| **INV-SLA-10** | **Security Response SLA** | 48-hour response acknowledgment and 5-business-day triage goal. | Documented security policy in `SECURITY.md` and multi-contact escalation. |
 
 ---
 
