@@ -255,6 +255,7 @@ decision-clicker --check
 |---|---|---|
 | `DECISION_CLICKER_CHAIN` | Pfad zum kanonischen Entscheidungsketten-Ordner | Automatisch ermittelt aus lokalem OneDrive-Stamm |
 | `DECISION_CLICKER_INBOX` | Optionaler Pfad zum Desktop-Postfach | `<OneDrive>/Desktop/TO-DECIDE-USER.txt` |
+| `DECISIONS_DB` | Lokaler, wegwerfbarer SQLite-Index der Kette (`decisions_db.py`) | `~/.decision-clicker/decisions.db` |
 | `DECISION_CLICKER_HOST` | Loopback-Bind-Adresse für den Miniserver | `127.0.0.1` |
 | `DECISION_CLICKER_PORT` | Port für den Miniserver | `8096` |
 
@@ -453,7 +454,7 @@ Vor jedem Release durchläuft Decision Clicker strenge Prüfungen:
 |---|---|---|---|
 | **Syntax & Bytecode** | `python -m compileall` | `src/`, `tests/` | 0 Syntaxfehler unter Python 3.10–3.13. |
 | **Linting & Stil** | `ruff check` | Gesamtes Repository | 0 Warnungen, vollständige PEP 8 Konformität. |
-| **Unit & Integration** | `pytest` | `tests/` | 409 bestandene Tests (100% grün). |
+| **Unit & Integration** | `pytest` | `tests/` | 410 bestandene Tests (100% grün). |
 | **Metadaten-Parität** | `tests/test_metadata.py` | Badges, PEP 621, Invarianten | Vertragstests verifizieren Dokumentation und SLAs. |
 | **Paketierung** | `python -m build` | Quell- & Wheel-Paket | Saubere Erstellung ohne Fehler. |
 

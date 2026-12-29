@@ -331,7 +331,7 @@ def test_no_rebaseline_with_an_open_journal(kette, server_lead):  # noqa: F811
 # ---------------------------------------------------------------------------
 @pytest.mark.parametrize("url,ok", [
     ("https://lead.example.org", True), ("http://127.0.0.1:8000", True), ("http://localhost:8000", False),
-    ("http://[::1]:8000", True), ("http://100.119.69.90:8000", True), ("http://100.64.0.1", True),
+    ("http://[::1]:8000", True), ("http://100.64.0.0:8000", True), ("http://100.64.0.0", True),
     ("http://100.127.255.254", True), ("http://mac-studio.tail1234.ts.net:8000", False),
     ("https://mac-studio.tail1234.ts.net:8000", True),
     ("http://100.63.255.255", False), ("http://100.128.0.1", False), ("http://192.168.1.5:8000", False),
