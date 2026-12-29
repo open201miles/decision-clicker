@@ -107,3 +107,14 @@ def test_main_ist_idempotent_und_baut_nur_bei_bedarf(register: Path, tmp_path: P
     assert db.main(argv + ["--check"]) == 0
     assert db.main(argv + ["--rebuild"]) == 0
     assert "gebaut" in capsys.readouterr().out
+
+
+def test_default_db_is_configurable_and_never_a_fixed_drive_path(tmp_path, monkeypatch):
+    monkeypatch.setenv("DECISIONS_DB", str(tmp_path / "own.db"))
+    assert db.default_db() == tmp_path / "own.db"
+    monkeypatch.delenv("DECISIONS_DB")
+    monkeypatch.setenv("DECISION_CLICKER_STATE_DIR", str(tmp_path / "state"))
+    assert db.default_db() == tmp_path / "state" / "decisions.db"
+    monkeypatch.delenv("DECISION_CLICKER_STATE_DIR")
+    monkeypatch.setattr(Path, "home", classmethod(lambda cls: tmp_path))
+    assert db.default_db() == tmp_path / ".decision-clicker" / "decisions.db"

@@ -44,17 +44,10 @@ VERSION = "1.5.0"
 SCHEMA = "decisions.index/1"
 GENERATOR = f"decisions_index.py {VERSION}"
 
-# Hostneutral (T-20260906-186783185, GATE-4-Korrektur): vorher hart auf den
-# Laptop-Pfad C:\Users\User\... codiert. `DECISIONS_ROOT` erlaubt einen
-# expliziten Override (z. B. fuer Tests oder abweichende Layouts); ohne ihn
-# wird der Pfad relativ zum Home-Verzeichnis des jeweiligen Hosts aufgeloest --
-# funktioniert unveraendert auf `C:\Users\<user>\...` (Workstation / Laptop),
-# ohne dass `--root` zwingend uebergeben werden muss. Siehe .TOPICS/CLAUDE.md:
-# derselbe Fix bereits fuer `.ELLMOS.MIGRATED.md` angewandt (T-20260815-37).
+# Wurzel aus dem Skriptstandort (dieses Skript liegt in <wurzel>/_tools/); `DECISIONS_ROOT` erlaubt einen
+# ausdruecklichen Override, z. B. fuer Tests oder abweichende Layouts.
 DEFAULT_ROOT = Path(
     os.environ.get("DECISIONS_ROOT")
-    # [C 2026-09-06 USER-MIND-Umzug] Standort-Ableitung statt altem
-    # _control-center/_DECISIONS-Pfad, vgl. decisions_db.py
     or Path(__file__).resolve().parent.parent
 )
 
@@ -63,7 +56,7 @@ DEFAULT_ROOT = Path(
 #
 # Die Dateinamen werden weiter unten bewusst mit exakten Mustern erkannt. Ein
 # weiter Glob wie ``TO-DECIDE-USER_*.txt`` nimmt sonst OneDrive-Konfliktkopien
-# wie ``TO-DECIDE-USER_4-WORKSTATION-LG.txt`` als aktive Kettenteile auf.
+# wie ``TO-DECIDE-USER_4-HOST-A.txt`` als aktive Kettenteile auf.
 DONE_NAME = "DECIDED-AND-DONE.md"
 ARCHIVE_DIR = "_decision-archive"
 ACTIVE_NAME = "TO-DECIDE-USER.txt"
@@ -363,7 +356,7 @@ class Entry:
 # Hilfen
 # --------------------------------------------------------------------------
 def normalise_scope(value: str) -> str:
-    """`SCOPE: host: ASUS-GEI` => `host:ASUS-GEI`; unbekanntes bleibt unveraendert."""
+    """`SCOPE: host: HOST-A` => `host:HOST-A`; unbekanntes bleibt unveraendert."""
     text = " ".join(value.split()).rstrip(".")
     match = re.match(r"^(global|host|projekt|akteur)\s*:?\s*(.*)$", text, re.I)
     if not match:

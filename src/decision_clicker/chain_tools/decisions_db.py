@@ -47,16 +47,20 @@ VERSION = "1.0.0"
 SCHEMA_NAME = "decisions.db/1"
 GENERATOR = f"decisions_db.py {VERSION}"
 
-# Kein Benutzername im Pfad -> gilt unveraendert auf ASUS-GEI und WORKSTATION-LG.
-DEFAULT_DB = Path(
-    os.environ.get("DECISIONS_DB") or Path("C:/_Local_DEV/DATA_STORE/decisions.db")
-)
+
+def default_db() -> Path:
+    """``DECISIONS_DB``, sonst der Nutzerordner des Clickers -- auf jedem System ausserhalb der Kette."""
+    if configured := os.environ.get("DECISIONS_DB"):
+        return Path(configured).expanduser()
+    state = os.environ.get("DECISION_CLICKER_STATE_DIR")
+    return (Path(state).expanduser() if state else Path.home() / ".decision-clicker") / "decisions.db"
+
+
+DEFAULT_DB = default_db()
 
 # Wurzel aus dem Skriptstandort ableiten (dieses Skript liegt in <wurzel>/_tools/),
-# NICHT `di.DEFAULT_ROOT` erben: der zeigt seit dem Ordnerumzug vom 2026-09-06
-# (_control-center/_DECISIONS -> _control-center/_CONTROL/_DECISIONS) auf den
-# alten Pfad. Dort steht nur noch ein MOVED-Stub. `DECISIONS_ROOT` bleibt der
-# gemeinsame Override beider Werkzeuge.
+# unabhaengig von `di.DEFAULT_ROOT`. `DECISIONS_ROOT` ist der gemeinsame Override
+# beider Werkzeuge.
 DEFAULT_ROOT = Path(
     os.environ.get("DECISIONS_ROOT") or Path(__file__).resolve().parent.parent
 )

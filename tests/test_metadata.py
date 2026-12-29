@@ -225,7 +225,7 @@ def test_llms_txt_freshness_and_parity():
     """Verify llms.txt is up to date with version 1.1.2 and recent timestamp."""
     llms_text = (ROOT / "llms.txt").read_text(encoding="utf-8")
     assert "2026-11-24" in llms_text
-    assert "409 passed" in llms_text
+    assert "410 passed" in llms_text
     assert "1.1.2" in llms_text
     assert "decision_clicker/api.py" in llms_text
     assert "decision_clicker/writer.py" in llms_text
@@ -430,7 +430,8 @@ def test_ast_zero_hardcoded_secrets_and_personal_paths():
     patterns = [
         (re.compile(r"(?i)api[_-]?key\s*[:=]\s*['\"][^'\"]{10,}['\"]"), "API Key"),
         (re.compile(r"-----BEGIN (?:RSA |EC |DSA |OPENSSH )?PRIVATE KEY-----"), "Private Key"),
-        (re.compile(r"C:\\Users\\lukas", re.IGNORECASE), "Personal path"),
+        (re.compile(r"C:[\\/]+Users[\\/]+(?!<)\w", re.IGNORECASE), "Personal path"),
+        (re.compile(r"[A-Z]:[\\/]+_Local_DEV", re.IGNORECASE), "Fixed developer path"),
         (re.compile(r"ghp_[a-zA-Z0-9]{36}"), "GitHub Token"),
     ]
     for py_file in src_dir.rglob("*.py"):

@@ -255,6 +255,7 @@ decision-clicker --check
 |---|---|---|
 | `DECISION_CLICKER_CHAIN` | Path to the canonical decision-chain directory | Auto-discovered from local OneDrive roots (`OneDrive`, `OneDrive-Personal`) |
 | `DECISION_CLICKER_INBOX` | Optional legacy desktop intake postbox | `<OneDrive>/Desktop/TO-DECIDE-USER.txt` |
+| `DECISIONS_DB` | Local, disposable SQLite index of the chain (`decisions_db.py`) | `~/.decision-clicker/decisions.db` |
 | `DECISION_CLICKER_HOST` | Loopback bind address for HTTP mini-UI | `127.0.0.1` |
 | `DECISION_CLICKER_PORT` | Port for the HTTP mini-UI | `8096` |
 
@@ -453,7 +454,7 @@ All modifications undergo strict validation gates prior to release:
 |---|---|---|---|
 | **Syntax & Bytecode** | `python -m compileall` | `src/`, `tests/` | 0 syntax errors, valid bytecode across Python 3.10–3.13. |
 | **Linting & Quality** | `ruff check` | Entire repository | 0 linting warnings or style violations. |
-| **Unit & Integration** | `pytest` | `tests/` | 409 tests passed (100% green). |
+| **Unit & Integration** | `pytest` | `tests/` | 410 tests passed (100% green). |
 | **Metadata Parity** | `tests/test_metadata.py` | Badges, PEP 621, Invariants | Contract tests pass verifying docs, URLs, and SLAs. |
 | **Build & Packaging** | `python -m build` | Source & Wheel dists | Clean build of distributable `.tar.gz` and `.whl`. |
 
